@@ -12,7 +12,7 @@ A skeleton of a script-to-video-to-schedule pipeline. Every model and service ca
 
 Python 3.11 or newer. The package uses the standard library only; `pytest` is the single development dependency. Fake adapters write deterministic placeholder artifacts (a sine-wave WAV and a text storyboard), so everything runs offline.
 
-This is a teaching and portfolio project. It is not a video generator and it does not call any real service.
+It is not a video generator and it does not call any real service. [Back to the overview](../README.md).
 
 ## Architecture
 
@@ -91,7 +91,7 @@ stateDiagram-v2
 ## Quick start
 
 ```bash
-git clone <this repo>
+git clone https://github.com/JHabli20/ai-video-pipeline-skeleton.git
 cd ai-video-pipeline-skeleton/skeleton
 python -m venv .venv && . .venv/bin/activate
 pip install pytest
