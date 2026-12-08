@@ -1,4 +1,4 @@
-# ai-video-pipeline-skeleton
+# ai-video-engine
 
 A skeleton of a script-to-video-to-schedule pipeline. Every model and service call (research, script, voice, render, transcription, publishing) is a stub behind a small interface. What is real is the engineering around the models:
 
@@ -91,8 +91,8 @@ stateDiagram-v2
 ## Quick start
 
 ```bash
-git clone https://github.com/JHabli20/ai-video-pipeline-skeleton.git
-cd ai-video-pipeline-skeleton/skeleton
+git clone https://github.com/JHabli20/ai-video-engine.git
+cd ai-video-engine/skeleton
 python -m venv .venv && . .venv/bin/activate
 pip install pytest
 

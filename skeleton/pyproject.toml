@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "ai-video-pipeline-skeleton"
+name = "ai-video-engine"
 version = "0.1.0"
 description = "Skeleton of a script-to-video-to-schedule pipeline: durable queue, retries, resumable runs, quality gates. Every model call is a stub."
 readme = "README.md"

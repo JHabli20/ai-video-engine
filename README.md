@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JHabli20/ai-video-pipeline-skeleton/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/JHabli20/ai-video-pipeline-skeleton/tests.yml?branch=main&style=flat-square&label=tests" alt="tests"></a>
+  <a href="https://github.com/JHabli20/ai-video-engine/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/JHabli20/ai-video-engine/tests.yml?branch=main&style=flat-square&label=tests" alt="tests"></a>
   <img src="https://img.shields.io/badge/python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.11+">
   <img src="https://img.shields.io/badge/dependencies-none-3FB950?style=flat-square" alt="No dependencies">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-58A6FF?style=flat-square" alt="MIT license"></a>
