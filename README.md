@@ -50,6 +50,8 @@ A 31-second ad for a dental clinic app, made for a WhatsApp campaign to dentists
 </tr>
 </table>
 
+https://github.com/user-attachments/assets/69f0a2d2-b627-443e-bdd9-7d02f1fcb1d4
+
 <p align="center"><img src="media/films/dentistry-strip.webp" width="100%" alt="Six frames from the film, from the paper files to the app and the end card"></p>
 
 ## What it produces
