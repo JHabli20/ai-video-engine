@@ -18,6 +18,16 @@ This is how I run an automated video engine. It researches topics, writes script
 
 This page shows what the engine makes and how it works. The small code folder next to it is a working illustration of the engineering underneath.
 
+### At a glance
+
+| | |
+|---|---|
+| **Problem** | Posting short videos every day in several languages by hand takes a full team. |
+| **What I built** | An engine that researches, scripts, voices, renders, checks and publishes videos on its own. |
+| **Result** | About 20 videos a day, plus posts and carousels, to TikTok, Instagram, Facebook and YouTube. |
+| **My role** | Designed, built and run it end to end. |
+| **Stack** | Python, LLMs, HeyGen, ElevenLabs, HyperFrames, speech-to-text checks, Linux |
+
 ## What it produces
 
 Six kinds of video, all from the same engine. Click a title to open the real video where it is public.
@@ -81,6 +91,11 @@ flowchart LR
 - 95 tests, standard library only.
 
 To run it, see [skeleton/README.md](skeleton/README.md).
+
+## Lessons learned
+
+- **The first line decides everything.** Videos with clear visuals still failed when the script was vague, so every script now opens by stating the topic plainly.
+- **Check what a person hears, not only what the file says.** A speech model listens to every render and compares it with the script, which catches wrong names and cut-off words that a file check never sees.
 
 <p align="center">
   <sub>MIT licensed · Built by <a href="https://www.linkedin.com/in/jad-habli/">Jad Habli</a> · <a href="https://github.com/JHabli20">More work</a></sub>
