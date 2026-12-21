@@ -23,10 +23,34 @@ This page shows what the engine makes and how it works. The small code folder ne
 | | |
 |---|---|
 | **Problem** | Posting short videos every day in several languages by hand takes a full team. |
-| **What I built** | An engine that researches, scripts, voices, renders, checks and publishes videos on its own. |
+| **What I built** | An engine that researches, scripts, voices, renders, checks and publishes videos on its own, plus AI ad films made with Seedance. |
 | **Result** | About 20 videos a day, plus posts and carousels, to TikTok, Instagram, Facebook and YouTube. |
 | **My role** | Designed, built and run it end to end. |
-| **Stack** | Python, LLMs, HeyGen, ElevenLabs, HyperFrames, speech-to-text checks, Linux |
+| **Stack** | Python, LLMs, Seedance, HeyGen, ElevenLabs, HyperFrames, speech-to-text checks, Linux |
+
+## Latest: AI ad films with Seedance
+
+A 31-second ad for a dental clinic app, made for a WhatsApp campaign to dentists. The story is simple: a dentist loses time hunting through paper files, then finds everything in the app in seconds.
+
+<table>
+<tr>
+<td width="33%" align="center"><img src="media/films/dentistry-hook.gif" width="100%" alt="Opening of the film: a 3D animated dentist buried in paper files"><br><sub>The hook, made with Seedance</sub></td>
+<td width="33%" align="center"><img src="media/films/dentistry-app.gif" width="100%" alt="Middle of the film: real app screens with the patient's allergy and dental chart"><br><sub>Real app screens, demo patient</sub></td>
+<td width="34%" valign="middle">
+
+**How it was made**
+
+- **Character scenes** generated with Seedance 2.5 from written shot prompts, then cut together without a narrator so the picture tells the story.
+- **App scenes** recorded from the real app running on a demo clinic with made-up patients.
+- **Voice** from ElevenLabs with emotion directions. Three takes per line, and a speech model picks the clearest one.
+- **Assembly** in HyperFrames: captions, timing to the voice, sound and the end card.
+- **Four versions:** English, plus Lebanese, Egyptian and Gulf Arabic with their own scripts and voices.
+
+</td>
+</tr>
+</table>
+
+<p align="center"><img src="media/films/dentistry-strip.webp" width="100%" alt="Six frames from the film, from the paper files to the app and the end card"></p>
 
 ## What it produces
 
